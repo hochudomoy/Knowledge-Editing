@@ -254,7 +254,7 @@ counterfact = load_counterfact(COUNTERFACT_PATH)
 examples = [prepare_counterfact_example(counterfact[i]) for i in range(N_EXAMPLES)]
 all_results = []
 
-tokenizer = AutoTokenizer.from_pretrained("gpt2-xl")
+tokenizer = AutoTokenizer.from_pretrained("Qwen/Qwen3.5-9B-Base")
 hparams = FTHyperParams.from_hparams(HYPERPARAMS)
 hparams.layers = [LAYER]
 hparams.device = device
