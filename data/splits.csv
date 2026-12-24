@@ -1,0 +1,401 @@
+﻿case_id,source_id,head_id,subject,relation_id,knowledge_category,family_id,family_size,split
+med_0,12188,Q47715,Down syndrome,P1057,unknown,0,1,val
+med_1,9273,Q7256223,Psychiatric Clinics of North America,P123,known,1,1,test
+med_2,1283,Q1512929,Health equity,P1269,unknown,2,1,train
+med_3,14515,Q10709145,Umedalens mentalsjukhus,P131,unknown,3,1,test
+med_4,18669,Q30134051,Therapy,P136,unknown,4,1,train
+med_5,13131,Q17041323,Centurion ARV Mk II,P137,unknown,5,1,train
+med_6,1753,Q6817413,Mental Health Commission of Canada,P159,known,6,1,train
+med_7,18067,Q85939995,SHC014-CoV,P1605,known,7,1,val
+med_8,8796,Q590657,Orsec plan,P17,unknown,8,1,train
+med_9,17494,Q7623412,Streptosporangineae,P171,unknown,9,1,train
+med_10,6657,Q413486,diphenhydramine,P1909,unknown,10,1,val
+med_11,14084,Q42610038,Shingrix,P1924,unknown,11,1,train
+med_12,3562,Q2346415,meningoencephalitis,P1995,known,12,1,train
+med_13,6874,Q7168387,pericardial window techniques,P2175,unknown,13,1,train
+med_14,4034,Q82504,Endocarditis,P2176,unknown,14,1,test
+med_15,20168,Q2626074,Diffuse large B-cell lymphoma,P2293,unknown,15,1,train
+med_16,19058,Q596579,cardiac output,P279,unknown,16,1,train
+med_17,20933,Q17395477,animal suffering,P361,unknown,17,1,train
+med_18,1830,Q1139744,emergency communication system,P366,unknown,18,1,train
+med_19,4993,Q4915391,Biox,P452,unknown,19,1,train
+med_20,12937,Q48836314,Alpha Delta Theta,P463,unknown,20,1,train
+med_21,12321,Q1468807,Mine-Resistant Ambush Protected vehicle,P495,known,21,1,train
+med_22,20458,Q7989177,Westminster Larger Catechism,P50,unknown,22,1,train
+med_23,8083,Q616087,Aortic valve insufficiency,P5131,unknown,23,1,train
+med_24,12109,Q17115849,head pressing,P5132,unknown,24,1,test
+med_25,14064,Q715789,Genetic mapping,P527,unknown,25,1,train
+med_26,6343,Q7451399,Sentry Group,P749,unknown,26,1,train
+med_27,6862,Q422252,dexamethasone,P769,known,27,1,val
+med_28,4113,Q36855,Swine influenza,P780,unknown,28,1,train
+med_29,2206,Q4838947,Bacillary peliosis,P828,unknown,29,1,test
+med_30,716,Q272002,foodborne illness,P923,unknown,30,1,train
+med_31,2544,Q1435409,folie à deux,P924,unknown,31,1,val
+med_32,9341,Q2986781,Pneumonic plague,P927,unknown,32,1,train
+med_33,21111,Q7739660,The Highly Effective Detective,P123,unknown,33,1,test
+med_34,21021,Q1089605,chunking,P1269,known,34,1,val
+med_35,17143,Q5061261,Central Institute of Psychiatry,P131,known,35,1,test
+med_36,19616,Q5287348,Doctor Kiss Kiss,P136,unknown,36,1,train
+med_37,10100,Q7907943,Vaccine Adverse Event Reporting System,P137,known,37,1,val
+med_38,3617,Q7010176,New Mexico Department of Health,P159,known,38,1,train
+med_39,1107,Q2110883,1972 Yugoslav smallpox outbreak,P17,unknown,39,1,test
+med_40,17154,Q12217510,Armatimonadota,P171,unknown,40,1,train
+med_41,8951,Q5198674,cyclobenzaprine,P1909,unknown,41,1,test
+med_42,8798,Q5248726,acute prostatitis,P1995,known,42,1,train
+med_43,23554,Q1657279,Mirror therapy,P2175,unknown,43,1,val
+med_44,12234,Q324464,Testicular cancer,P2176,unknown,44,1,test
+med_45,94,Q3508669,Loeys-Dietz syndrome,P2293,unknown,45,1,test
+med_46,1590,Q783906,neurologist,P279,unknown,46,1,val
+med_47,20647,Q17039603,Nobody Does It Betta,P361,unknown,47,1,train
+med_48,6859,Q1140527,emergency exit,P366,known,48,1,train
+med_49,120,Q1774587,hospital network,P452,unknown,49,1,val
+med_50,20030,Q6077660,Love Medicine,P495,unknown,50,1,val
+med_51,1278,Q5156195,Compendium of Pharmaceuticals and Specialties,P50,unknown,51,1,val
+med_52,3332,Q7888578,neurosyphilis,P5131,unknown,52,1,test
+med_53,12195,Q1790966,Cabinet Office Briefing Room,P527,unknown,53,1,train
+med_54,12731,Q3595325,Advanced Materials and Processes Research Institute,P749,unknown,54,1,train
+med_55,12054,Q416132,betamethasone,P769,unknown,55,1,train
+med_56,2181,Q172941,peptic ulcer disease,P780,unknown,56,1,train
+med_57,428,Q3089469,sequelae,P828,unknown,57,1,val
+med_58,9590,Q7624020,stringhalt,P923,unknown,58,1,train
+med_59,6775,Q4894912,berserk llama syndrome,P924,unknown,59,1,train
+med_60,15906,Q876887,Cellulitis,P927,unknown,60,1,test
+med_61,11628,Q7708441,Textbook of Biochemistry,P123,unknown,61,1,val
+med_62,2611,Q2709115,female hysteria,P1269,unknown,62,1,test
+med_63,20226,Q4686115,Advanced Airlift Tactics Training Center,P131,unknown,63,1,test
+med_64,10399,Q5333212,Ecological Genetics,P136,unknown,64,1,train
+med_65,11654,Q28169279,Operation Sankat Mochan,P137,unknown,65,1,val
+med_66,6813,Q24950273,Register of Clinical Technologists,P159,unknown,66,1,val
+med_67,22317,Q112032782,St. Joseph's Hospital ,P17,unknown,67,1,train
+med_68,16723,Q26270830,Paucisalibacillus,P171,unknown,68,1,val
+med_69,5177,Q213098,progeria,P1995,unknown,69,1,val
+med_70,10904,Q112242180,Olipudase alfa,P2175,unknown,70,1,test
+med_71,3482,Q847583,Cardiomyopathy,P2176,unknown,71,1,test
+med_72,301,Q55345705,deafness-enamel hypoplasia-nail defects syndrome,P2293,unknown,72,1,test
+med_73,14609,Q106390652,Abdala,P279,unknown,73,1,val
+med_74,8349,Q1813474,teaching hospital,P361,unknown,74,1,train
+med_75,7657,Q898284,Fire door,P366,unknown,75,1,val
+med_76,4989,Q7834449,Transitional Learning Center,P452,unknown,76,1,val
+med_77,20654,Q28452734,Diagnosis: Murder ,P495,unknown,77,1,val
+med_78,10250,Q56289942,Little Boy Found,P50,unknown,78,1,train
+med_79,3569,Q124407,type-1 diabetes,P5131,unknown,79,1,val
+med_80,3812,Q2915349,neurodiversity,P527,unknown,80,1,test
+med_81,17828,Q7935294,Virus Music,P749,unknown,81,1,train
+med_82,20082,Q414028,meloxicam,P769,known,82,1,test
+med_83,166,Q44727,chickenpox,P780,known,83,1,train
+med_84,1862,Q4803677,asbestos-related disease,P828,known,84,1,test
+med_85,4035,Q209733,chronic fatigue syndrome,P923,unknown,85,1,val
+med_86,6176,Q180664,acute lymphocytic leukemia,P924,unknown,86,1,test
+med_87,11619,Q5749020,Squamous cell carcinoma of the lung,P927,unknown,87,1,train
+med_88,20360,Q2399559,Oxford Advanced Learner's Dictionary,P123,known,88,1,train
+med_89,23921,Q7923720,Veterinary ethics,P1269,unknown,89,1,train
+med_90,2737,Q5615216,Art/Brut Center Gugging,P131,unknown,90,1,train
+med_91,8774,Q3815248,Killing Time,P136,unknown,91,1,train
+med_92,8952,Q5514156,GPAT,P137,unknown,92,1,train
+med_93,11681,Q16241106,Center for Survivors of Torture,P159,unknown,93,1,train
+med_94,5592,Q7128604,Palomar Health,P17,unknown,94,1,train
+med_95,17678,Q18675188,Acanthopleuribacterales,P171,unknown,95,1,train
+med_96,551,Q4807981,asphyxiating thoracic dysplasia,P1995,unknown,96,1,train
+med_97,317,Q2563466,Wertheim-Meigs operation,P2175,unknown,97,1,train
+med_98,974,Q337998,acariasis,P2176,unknown,98,1,train
+med_99,557,Q1138188,Cowden syndrome 1,P2293,unknown,99,1,train
+med_100,11389,Q108853703,Vaccination in Bangladesh,P279,unknown,100,1,val
+med_101,10725,Q2999756,Bowl of Hygieia,P361,unknown,101,1,test
+med_102,8623,Q7880671,Ultrasound research interface,P366,unknown,102,1,train
+med_103,7314,Q5242782,DayQuil,P452,unknown,103,1,train
+med_104,21352,Q12747957,New Trinity Baroque,P495,unknown,104,1,val
+med_105,5444,Q108386495,Semashko model,P50,known,105,1,train
+med_106,10082,Q3640984,third-degree atrioventricular block,P5131,unknown,106,1,val
+med_107,4763,Q1639204,Hutchinson's triad,P527,unknown,107,1,test
+med_108,14646,Q5378980,Fobaproa,P749,unknown,108,1,test
+med_109,8330,Q186257,lormetazepam,P769,unknown,109,1,train
+med_110,3559,Q603644,Ascending cholangitis,P780,known,110,1,val
+med_111,7289,Q1163908,melena,P828,unknown,111,1,test
+med_112,5166,Q650912,bacteremia,P923,known,112,1,train
+med_113,14565,Q388113,placental abruption,P924,unknown,113,1,val
+med_114,3772,Q42297149,coronary catheterization,P927,unknown,114,1,test
+med_115,10723,Q4656055,A Complicated Kindness,P123,unknown,115,1,train
+med_116,9297,Q16262180,Behavior therapy,P1269,unknown,116,1,val
+med_117,16813,Q6310938,Jumeirah Al Khor,P131,known,117,1,train
+med_118,22893,Q10379226,Telepathic Surgery,P136,unknown,118,1,train
+med_119,3800,Q4634267,3.67 m Advanced Electro Optical System Telescope,P137,unknown,119,1,train
+med_120,17370,Q7144966,Patient First,P159,unknown,120,1,train
+med_121,4484,Q7515808,Silver Alert,P17,unknown,121,1,train
+med_122,17863,Q107182597,Neobacillus,P171,unknown,122,1,train
+med_123,23842,Q1394580,paraneoplastic pemphigus,P1995,known,123,1,train
+med_124,3543,Q1751597,oophorectomy,P2175,unknown,124,1,train
+med_125,5637,Q633403,asthenia,P2176,unknown,125,1,val
+med_126,527,Q3508563,leukoencephalopathy with vanishing white matter,P2293,unknown,126,1,test
+med_127,6432,Q22275999,Methanogenesis,P279,unknown,127,1,train
+med_128,568,Q424221,acute stress reaction,P361,unknown,128,1,train
+med_129,20043,Q2097481,Pivot-shift test,P366,unknown,129,1,train
+med_130,3894,Q7646199,Surgical Care Affiliates,P452,unknown,130,1,val
+med_131,22557,Q18794270,Novel Therapeutic Targets for Antiarrhythmic Drugs,P495,unknown,131,1,train
+med_132,8136,Q1737034,Kaufman Assessment Battery for Children,P50,unknown,132,1,train
+med_133,1175,Q25326960,FOLFOXIRI,P527,known,133,1,train
+med_134,14322,Q63367373,Amcal,P749,unknown,134,1,train
+med_135,18690,Q419472,pyridostigmine,P769,unknown,135,1,train
+med_136,4636,Q2046550,diabetic neuropathy,P780,unknown,136,1,train
+med_137,5532,Q1415396,Pel-Ebstein fever,P828,unknown,137,1,train
+med_138,12161,Q3242950,kidney cancer,P924,unknown,138,1,train
+med_139,896,Q2066669,Spigelian hernia,P927,unknown,139,1,test
+med_140,925,Q16823989,50 Signs of Mental Illness,P123,unknown,140,1,train
+med_141,3658,Q123912807,expulsion from the United Nations,P1269,unknown,141,1,train
+med_142,20105,Q21626577,Laiko General Hospital of Athens,P131,unknown,142,1,val
+med_143,23222,Q55390993,Safe in the Car,P136,unknown,143,1,train
+med_144,1911,Q9031053,Medical Center Station,P137,unknown,144,1,val
+med_145,7852,Q9666780,Military Police of Rio Grande do Sul,P159,known,145,1,val
+med_146,20438,Q105440583,"Test, Trace, Protect",P17,unknown,146,1,train
+med_147,17842,Q12971472,Synergistota,P171,unknown,147,1,train
+med_148,151,Q25043696,hyperbaric treatment schedules,P1995,known,148,1,train
+med_149,10397,Q7260019,punctal plug,P2175,known,149,1,val
+med_150,831,Q259626,Aspergillosis,P2176,unknown,150,1,val
+med_151,711,Q630090,Glycogen storage disease I,P2293,unknown,151,1,train
+med_152,109,Q386014,Gender-based medicine,P279,unknown,152,1,train
+med_153,15471,Q1742975,psychotraumatology,P361,unknown,153,1,train
+med_154,21528,Q65064978,evidence packaging,P366,unknown,154,1,train
+med_155,11776,Q105046695,Ambulance services,P452,unknown,155,1,train
+med_156,4128,Q4181935,Korsakov Journal of Neurology and Psychiatry,P495,unknown,156,1,train
+med_157,125,Q2575340,treatment of cancer,P527,unknown,157,1,train
+med_158,15499,Q19894918,Open Source Drug Discovery,P749,unknown,158,1,test
+med_159,5880,Q412486,allopurinol,P769,unknown,159,1,train
+med_160,23935,Q1061988,Flail chest,P780,unknown,160,1,train
+med_161,1429,Q4832491,Nutritional muscular dystrophy,P828,unknown,161,1,train
+med_162,1615,Q1607635,feline hepatic lipidosis,P924,unknown,162,1,test
+med_163,214,Q2165663,Chronic granulomatous disease,P927,unknown,163,1,train
+med_164,20803,Q4752309,Anatomy of the Spirit,P123,unknown,164,1,val
+med_165,21099,Q286136,half maximal effective concentration,P1269,known,165,1,test
+med_166,3957,Q5367076,Eloise,P131,unknown,166,1,train
+med_167,13007,Q943510,Mas Borracho,P136,unknown,167,1,test
+med_168,14979,Q110565315,HMS Acute,P137,known,168,1,train
+med_169,9884,Q7448968,SemBioSys Genetics,P159,unknown,169,1,train
+med_170,20709,Q6715233,MD² International,P17,unknown,170,1,val
+med_171,17664,Q125790936,Afifellaceae,P171,unknown,171,1,test
+med_172,10282,Q5429677,failed back syndrome,P1995,unknown,172,1,test
+med_173,20931,Q15748953,Gender-affirming therapy,P2175,unknown,173,1,val
+med_174,15820,Q7514772,silent stroke,P2176,unknown,174,1,train
+med_175,1474,Q30314087,hypertension and brachydactyly syndrome,P2293,unknown,175,1,test
+med_176,1539,Q5156400,Complement 3 deficiency,P279,unknown,176,1,train
+med_177,14699,Q1920928,mentalization,P361,unknown,177,1,train
+med_178,16376,Q17012124,Emergency preparedness,P366,unknown,178,1,test
+med_179,19357,Q60787880,De Morbis Artificum Diatriba,P495,unknown,179,1,train
+med_180,47,Q2745492,care in France,P527,unknown,180,1,test
+med_181,6267,Q30103166,Hôpitaux Universitaires Henri Mondor,P749,known,181,1,train
+med_182,22591,Q416232,prasugrel,P769,unknown,182,1,test
+med_183,5599,Q1453590,freemartinism,P780,unknown,183,1,test
+med_184,7318,Q7611608,Steroid diabetes,P828,unknown,184,1,train
+med_185,3831,Q5419654,excited delirium,P924,unknown,185,1,train
+med_186,1476,Q182155,herpes zoster,P927,unknown,186,1,test
+med_187,19637,Q16959059,Confessions of a Sociopath,P123,unknown,187,1,train
+med_188,20201,Q592442,prognosis,P1269,unknown,188,1,val
+med_189,19924,Q7496206,Shifa College of Medicine,P131,known,189,1,val
+med_190,13080,Q5122501,Cities of the Sun,P136,unknown,190,1,train
+med_191,3296,Q3410447,Publicis Healthcare Communications Group,P159,unknown,191,1,val
+med_192,5584,Q6682075,Los Angeles County Department of Mental Health,P17,unknown,192,1,val
+med_193,16739,Q110746365,Atribacterota,P171,unknown,193,1,train
+med_194,1500,Q622437,alpha-1-antitrypsin deficiency,P1995,unknown,194,1,train
+med_195,5162,Q1458658,decompressive craniectomy,P2175,unknown,195,1,train
+med_196,5170,Q7315912,respiratory distress,P2176,unknown,196,1,test
+med_197,5635,Q357503,Bariatric surgery,P279,known,197,1,train
+med_198,7969,Q1982425,In Jungian psychology,P361,unknown,198,1,test
+med_199,4649,Q123501621,3D printed medication,P366,unknown,199,1,val
+med_200,11616,Q5442885,Feminist psychology,P527,unknown,200,1,test
+med_201,3541,Q5102433,Chittaranjan National Cancer Institute,P749,unknown,201,1,val
+med_202,532,Q17071650,Calcium channel blocker toxicity,P828,unknown,202,1,train
+med_203,1734,Q624497,altitude sickness,P924,unknown,203,1,train
+med_204,268,Q16257164,Inflammatory fibroid polyp,P927,known,204,1,train
+med_205,5600,Q1480305,Fetal surgery,P1269,unknown,205,1,train
+med_206,14371,Q18393616,The Oxford College of Pharmacy,P131,unknown,206,1,val
+med_207,16524,Q7782535,Therapy,P136,unknown,207,1,train
+med_208,2920,Q6048495,International Association of Gerontology and Geriatrics,P159,unknown,208,1,train
+med_209,22840,Q7813708,Emergency Service Unit,P17,unknown,209,1,train
+med_210,17531,Q871759,Thermoanaerobacterales,P171,unknown,210,1,train
+med_211,110,Q3843811,immune disorder,P1995,known,211,1,train
+med_212,20416,Q2099763,Plumpy'nut,P2175,unknown,212,1,val
+med_213,17962,Q860395,osteomalacia,P2176,unknown,213,1,val
+med_214,19798,Q622676,Hydrotherapy,P279,unknown,214,1,train
+med_215,4688,Q1781748,distribution,P361,unknown,215,1,test
+med_216,9737,Q5421154,experimental drug,P366,unknown,216,1,train
+med_217,6186,Q1493197,gamma knife,P527,unknown,217,1,train
+med_218,12950,Q1782619,lucid interval,P828,unknown,218,1,train
+med_219,6673,Q7456220,set,P1269,unknown,219,1,train
+med_220,6774,Q4823415,Australasian College for Emergency Medicine,P131,unknown,220,1,val
+med_221,11908,Q7398479,Safe Harbour,P136,unknown,221,1,train
+med_222,9292,Q6781319,Maryland Department of Emergency Management,P159,unknown,222,1,train
+med_223,20866,Q24060453,The Josh Carrick Foundation,P17,unknown,223,1,train
+med_224,17214,Q3967005,Sporolactobacillaceae,P171,unknown,224,1,val
+med_225,12906,Q1423683,mysophobia,P1995,unknown,225,1,train
+med_226,1108,Q857300,Heimlich maneuver,P2175,known,226,1,val
+med_227,3203,Q916280,restless legs syndrome,P2176,unknown,227,1,test
+med_228,717,Q314676,notifiable disease,P279,known,228,1,train
+med_229,14085,Q6502518,Equilibrioception,P361,unknown,229,1,test
+med_230,11854,Q5165350,contingency fund,P366,unknown,230,1,train
+med_231,12146,Q162643,glycolytic process,P527,unknown,231,1,train
+med_232,8843,Q5548621,geotrichosis,P828,unknown,232,1,train
+med_233,16445,Q105256838,Vaccine safety,P1269,unknown,233,1,val
+med_234,8799,Q5468682,Forensic Fugues and Medicolegal Medleys,P136,unknown,234,1,val
+med_235,11830,Q17079951,LuminAID,P159,unknown,235,1,train
+med_236,19046,Q6961538,name of Quebec City,P17,known,236,1,train
+med_237,18311,Q18965136,Salmonid herpesvirus 2,P171,unknown,237,1,train
+med_238,11297,Q1306218,Pericardial effusion,P1995,known,238,1,val
+med_239,6542,Q25091506,Prostatic artery embolization,P2175,known,239,1,train
+med_240,3205,Q1343674,lice infestation,P2176,unknown,240,1,val
+med_241,2740,Q105434,Hypochondriasis,P279,unknown,241,1,train
+med_242,11860,Q272021,Gestalt psychology,P361,unknown,242,1,train
+med_243,528,Q3536444,tissue and organ harvesting,P366,known,243,1,test
+med_244,1548,Q1519812,health policy,P527,unknown,244,1,train
+med_245,8590,Q123392587,deafferentation,P828,unknown,245,1,train
+med_246,15523,Q1571008,Vulvodynia,P1269,unknown,246,1,train
+med_247,11337,Q4655633,A Brief Crack of Light,P136,unknown,247,1,train
+med_248,23300,Q112948997,Children At Risk in Ireland,P159,unknown,248,1,train
+med_249,15173,Q18354214,European Academy of Neurology,P17,unknown,249,1,train
+med_250,17799,Q25577567,Cyanobacteriota,P171,unknown,250,1,test
+med_251,11907,Q6884011,mixed receptive-expressive language disorder,P1995,unknown,251,1,test
+med_252,121,Q6164543,Jatene procedure,P2175,unknown,252,1,val
+med_253,74,Q578994,parasitic helminthiasis infectious disease,P2176,unknown,253,1,train
+med_254,624,Q5532952,genetics of obesity,P279,known,254,1,test
+med_255,12185,Q5261301,derailment,P361,unknown,255,1,train
+med_256,13677,Q3519101,drug checking,P366,known,256,1,test
+med_257,5757,Q29645799,Preventive nutrition,P527,unknown,257,1,train
+med_258,4628,Q632522,bacteriuria,P828,unknown,258,1,train
+med_259,15296,Q5867482,history of cancer chemotherapy,P1269,known,259,1,val
+med_260,20033,Q6806691,Medicine Bag,P136,unknown,260,1,train
+med_261,2618,Q7300160,ReachOut Healthcare America,P159,unknown,261,1,train
+med_262,3951,Q680364,Waivers,P17,unknown,262,1,train
+med_263,22550,Q6867816,Mink enteritis virus,P171,unknown,263,1,train
+med_264,15684,Q30314067,intraabdominal infection,P1995,unknown,264,1,train
+med_265,11263,Q1120640,community reinforcement and family training,P2175,unknown,265,1,train
+med_266,18,Q1130519,heart valve disease,P2176,unknown,266,1,train
+med_267,3700,Q319595,Presbyopia,P279,known,267,1,train
+med_268,12097,Q2204708,SABIO-Reaction Kinetics Database,P361,unknown,268,1,val
+med_269,837,Q878041,medical guideline,P366,unknown,269,1,val
+med_270,1608,Q2726043,chromoblastomycosis,P828,unknown,270,1,train
+med_271,5608,Q72290770,Autistic masking,P1269,known,271,1,train
+med_272,22740,Q5370566,Emergency Broadcast Network,P136,unknown,272,1,train
+med_273,9368,Q6403597,Ki Database,P159,unknown,273,1,train
+med_274,21782,Q123429402,New Orleans Pharmacy Museum,P17,unknown,274,1,train
+med_275,17869,Q105320684,Nitrospinota,P171,unknown,275,1,test
+med_276,23545,Q485831,Lymphopenia,P1995,known,276,1,test
+med_277,15278,Q21978988,Talkspace,P2175,known,277,1,train
+med_278,4042,Q476921,kidney failure,P2176,unknown,278,1,train
+med_279,14236,Q23580679,GMO conspiracy theories,P279,unknown,279,1,train
+med_280,9923,Q3754200,double-stranded DNA reverse transcriptase virus,P361,unknown,280,1,train
+med_281,3430,Q57573,on-board diagnostics,P366,unknown,281,1,train
+med_282,4631,Q5114000,Chronic solvent-induced encephalopathy,P828,unknown,282,1,train
+med_283,1693,Q7307703,refusal of medical assistance,P1269,unknown,283,1,train
+med_284,18519,Q26490868,The Black Flux,P136,unknown,284,1,test
+med_285,7312,Q7395195,SWOG,P159,unknown,285,1,train
+med_286,5579,Q4642291,67th Medical Group,P17,unknown,286,1,train
+med_287,18284,Q5179792,Cowpea mild mottle virus,P171,unknown,287,1,train
+med_288,11621,Q7168176,perforating granuloma annulare,P1995,known,288,1,test
+med_289,1558,Q1909343,dermatophytosis,P2176,unknown,289,1,val
+med_290,1665,Q111593131,vulvoplasty,P279,unknown,290,1,train
+med_291,15464,Q23043210,Doctor Who: The Companion Chronicles,P361,unknown,291,1,train
+med_292,14899,Q1050594,Recovery Console,P366,unknown,292,1,train
+med_293,5780,Q96058732,impact of the COVID-19 pandemic on food,P828,unknown,293,1,train
+med_294,7781,Q7458817,sexual repression,P1269,unknown,294,1,train
+med_295,14695,Q2186033,The Postmodern Condition,P136,unknown,295,1,val
+med_296,8162,Q96380237,Hall's Safe & Lock Co.,P159,unknown,296,1,test
+med_297,21082,Q4809407,Association for Behavioral and Cognitive Therapies,P17,unknown,297,1,train
+med_298,17356,Q845152,Planctobacteria,P171,unknown,298,1,train
+med_299,572,Q630552,retinitis,P1995,known,299,1,train
+med_300,9280,Q165328,osteoporosis,P2176,unknown,300,1,train
+med_301,5512,Q663041,Maturity-onset diabetes of the young,P279,known,301,1,test
+med_302,7687,Q17071034,negativity effect,P361,unknown,302,1,train
+med_303,2231,Q1397866,fasciotomy,P366,unknown,303,1,train
+med_304,2219,Q7229999,Porcine epidemic diarrhoea,P828,unknown,304,1,train
+med_305,9834,Q39087072,election in Wyoming,P1269,unknown,305,1,val
+med_306,20661,Q2579186,The Anatomy of Addiction,P136,unknown,306,1,train
+med_307,9966,Q125343079,Optometrists and Dispensing Opticians Registration Board of Nigeria,P159,unknown,307,1,train
+med_308,4140,Q21015932,The Henry Phipps Psychiatric Clinic,P17,unknown,308,1,val
+med_309,17838,Q7250335,Propionibacterineae,P171,unknown,309,1,test
+med_310,9626,Q4748162,amphetamine dependence,P1995,unknown,310,1,train
+med_311,1508,Q3281322,Peroxisomal disease,P2176,unknown,311,1,train
+med_312,19120,Q186240,ostracism,P279,unknown,312,1,train
+med_313,774,Q718753,drug interaction,P361,unknown,313,1,train
+med_314,1036,Q681384,lockout-tagout,P366,unknown,314,1,val
+med_315,1110,Q883708,Disease management,P1269,unknown,315,1,test
+med_316,17373,Q7772853,The Virus,P136,unknown,316,1,train
+med_317,14690,Q3407913,Algerian Civil Defence,P159,known,317,1,train
+med_318,2241,Q7567966,South Mississippi State Hospital,P17,unknown,318,1,train
+med_319,18053,Q16000326,Bat SARS-like coronavirus WIV1,P171,unknown,319,1,train
+med_320,835,Q815753,filariasis,P1995,unknown,320,1,test
+med_321,23605,Q1258984,herpes simplex virus keratitis,P2176,known,321,1,train
+med_322,16869,Q1074121,emergency landing,P279,unknown,322,1,test
+med_323,10446,Q3999,human anatomy,P361,unknown,323,1,train
+med_324,7566,Q527465,antibiogram,P366,unknown,324,1,test
+med_325,6781,Q124005638,medicalisation of sexuality,P1269,unknown,325,1,test
+med_326,9925,Q4752286,Anatomy Vessels,P136,unknown,326,1,train
+med_327,3359,Q26709091,Nursing and Midwifery Council of Nigeria,P159,known,327,1,val
+med_328,5037,Q4620882,2011 Dauphin Clinic Pharmacy Classic,P17,unknown,328,1,train
+med_329,17721,Q4832865,Azotobacteraceae,P171,unknown,329,1,train
+med_330,3952,Q685594,second-degree atrioventricular block,P1995,known,330,1,test
+med_331,2182,Q187440,urticaria,P2176,unknown,331,1,train
+med_332,11640,Q431643,microcephaly,P279,unknown,332,1,train
+med_333,417,Q17093010,Kentucky Inventory of Mindfulness Skills,P361,unknown,333,1,train
+med_334,12570,Q4259657,Lesnoye Sanatorium,P366,unknown,334,1,train
+med_335,7154,Q1193870,Multiple organ dysfunction syndrome,P1269,unknown,335,1,test
+med_336,22890,Q8056447,You'll Be Safe Here,P136,unknown,336,1,test
+med_337,17007,Q7501183,Shoppers Food & Pharmacy,P17,unknown,337,1,val
+med_338,17497,Q7827576,Toscana virus,P171,unknown,338,1,val
+med_339,3418,Q33987,webbed toes,P1995,unknown,339,1,train
+med_340,671,Q353172,a infectious disease,P2176,unknown,340,1,val
+med_341,16301,Q898090,fire alarm system,P279,unknown,341,1,val
+med_342,4299,Q109283898,Minister of Mental Health and Addi,P361,unknown,342,1,train
+med_343,9025,Q1425437,effective dose,P1269,unknown,343,1,test
+med_344,15207,Q6010565,In Recovery,P136,unknown,344,1,train
+med_345,22903,Q5370662,Emergency Use Authorization,P17,unknown,345,1,val
+med_346,17677,Q18668442,Spirochaetota,P171,unknown,346,1,train
+med_347,6505,Q865968,substance intoxication,P1995,known,347,1,train
+med_348,378,Q16958168,chronic gastritis,P2176,unknown,348,1,train
+med_349,14341,Q4007173,plague vaccine,P279,unknown,349,1,val
+med_350,18065,Q582071,Maternal-fetal medicine,P361,unknown,350,1,train
+med_351,5163,Q1518216,point of order,P1269,known,351,1,train
+med_352,13594,Q7772363,The Very Best of Men's Recovery Project,P136,unknown,352,1,train
+med_353,2355,Q974274,Lit de Justice,P17,unknown,353,1,test
+med_354,17217,Q5458950,Flexibacteraceae,P171,unknown,354,1,val
+med_355,719,Q17157254,Pathophysiology of Asthma,P1995,unknown,355,1,test
+med_356,4310,Q501561,Pericarditis,P2176,unknown,356,1,train
+med_357,5412,Q1166142,Erythema,P279,unknown,357,1,val
+med_358,4995,Q2062293,Vagus nerve stimulation,P361,unknown,358,1,train
+med_359,3015,Q473768,amniocentesis,P1269,unknown,359,1,train
+med_360,11145,Q7977117,We're Here to the End,P136,unknown,360,1,test
+med_361,10405,Q2338725,cannabis in California,P17,unknown,361,1,train
+med_362,17190,Q16989013,Rarobacteraceae,P171,unknown,362,1,test
+med_363,15854,Q1228801,discoid lupus erythematosus,P1995,known,363,1,train
+med_364,3833,Q1778287,Waldenström macroglobulinemia,P2176,unknown,364,1,train
+med_365,8688,Q4420149,Withdrawal symptom,P279,unknown,365,1,train
+med_366,9536,Q114773374,viral replication,P361,unknown,366,1,test
+med_367,2120,Q837512,Differential diagnosis,P1269,unknown,367,1,train
+med_368,15824,Q5308082,Driving for the Storm / Doctor Doctor,P136,unknown,368,1,val
+med_369,7139,Q21188232,The Hemp and Cannabis Foundation,P17,unknown,369,1,test
+med_370,17642,Q26267700,Olsenella,P171,unknown,370,1,train
+med_371,216,Q5062122,central nervous system disease,P1995,known,371,2,train
+med_372,618,Q1963588,hematopoietic system disease,P2176,unknown,372,1,test
+med_373,6342,Q5974727,drug liberation,P279,unknown,373,1,train
+med_374,23870,Q179515,Maslow's hierarchy of needs,P361,unknown,374,1,test
+med_375,5523,Q542022,Lumpectomy,P1269,unknown,375,1,val
+med_376,21516,Q7624291,Stroke You Up,P136,unknown,376,1,train
+med_377,9885,Q7574907,Specialized Criminal Court,P17,unknown,377,1,val
+med_378,3715,Q389123,Duck plague,P171,unknown,378,1,train
+med_379,11606,Q767311,Acne conglobata,P1995,known,379,1,train
+med_380,309,Q917447,Inflammatory bowel diseases,P2176,unknown,380,1,val
+med_381,1866,Q955638,High pressure neurological syndrome,P279,unknown,371,2,train
+med_382,9977,Q4021,plant anatomy,P361,unknown,381,1,train
+med_383,2642,Q44516,Pfannenstiel incision,P1269,unknown,382,1,test
+med_384,10717,Q5476776,Nurse Grenade,P136,unknown,383,1,train
+med_385,4697,Q5887206,Centre of Expertise on Euthanasia,P17,unknown,384,1,train
+med_386,18300,Q105759613,16BO133,P171,unknown,385,1,train
+med_387,8503,Q4223446,rthle cell,P1995,unknown,386,1,test
+med_388,5243,Q2457358,Medial epicondylitis,P2176,unknown,387,1,train
+med_389,15946,Q1637044,urine test strip,P279,unknown,388,1,train
+med_390,12,Q849994,Clinical chemistry,P361,unknown,389,1,train
+med_391,1269,Q1712331,Rh disease,P1269,unknown,390,1,val
+med_392,21682,Q4738467,Always and Never,P136,unknown,391,1,train
+med_393,17484,Q12063165,Fibrobacterota,P171,unknown,392,1,train
+med_394,11810,Q341986,acne aestivalis,P1995,unknown,393,1,train
+med_395,1547,Q1495661,gastrointestinal stromal tumor,P2176,known,394,1,train
+med_396,4185,Q7434130,scleral buckle,P279,unknown,395,1,val
+med_397,21389,Q7447965,self-expansion model,P361,unknown,396,1,train
+med_398,5529,Q2624927,susceptible individual,P1269,unknown,397,1,test
+med_399,17684,Q57899030,Coprothermobacterota,P171,unknown,398,1,test
