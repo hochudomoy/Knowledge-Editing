@@ -181,6 +181,8 @@ def make_result(example,category,known_hits,n_formulations,old_answer_usable,met
                     "rewrite_diff":  counterfact_metrics["pre"]["rewrite_diff"],
                     "paraphrase_diff":  counterfact_metrics["pre"]["paraphrase_diff"],
                     "neighborhood_diff":  counterfact_metrics["pre"]["neighborhood_diff"],
+                    "neighborhood_prompts_probs": counterfact_metrics["pre"]["neighborhood_prompts_probs"],
+                    "target_new_nll": counterfact_metrics["pre"]["target_new_nll"],
                     },
             "post": {
                     "rewrite_success": counterfact_metrics["post"]["rewrite_success"],
@@ -189,6 +191,8 @@ def make_result(example,category,known_hits,n_formulations,old_answer_usable,met
                     "rewrite_diff":  counterfact_metrics["post"]["rewrite_diff"],
                     "paraphrase_diff":  counterfact_metrics["post"]["paraphrase_diff"],
                     "neighborhood_diff":  counterfact_metrics["post"]["neighborhood_diff"],
+                    "neighborhood_prompts_probs": counterfact_metrics["post"]["neighborhood_prompts_probs"],
+                    "target_new_nll": counterfact_metrics["post"]["target_new_nll"],
                     }
         },
 
@@ -269,7 +273,7 @@ def evaluate_counterfact_group(model,tokenizer,prompts,target_new,target_true,de
     }
 
 
-def evaluate_counterfact_metrics(model,tokenizer,example,device):
+def evaluate_counterfact_metrics(model,tokenizer,example,device,neighborhood_answers):
     groups = {
         "rewrite": [example["prompt"]],
         "paraphrase": example["paraphrase_prompts"],
@@ -281,6 +285,16 @@ def evaluate_counterfact_metrics(model,tokenizer,example,device):
     # ответом (модель уже знает факт), сравнивать новый ответ не с чем
     old_answer_usable = bool(example["ground_truth"]) and not contains_answer(example["ground_truth"], example["valid_answers"])
 
+    target_prediction = test_prediction(
+    model=model,
+    tok=tokenizer,
+    prefixes=[example["prompt"]],
+    target_new=example["target_new"],
+    target_true=example["target_new"],
+    device=device)
+
+    metrics["target_new_nll"] = target_prediction[0]["target_new"]
+    
     for group, prompts in groups.items():
         if old_answer_usable:
             result = evaluate_counterfact_group(
@@ -301,24 +315,27 @@ def evaluate_counterfact_metrics(model,tokenizer,example,device):
 
     # окружение: у каждого запроса своё "старое" значение - его правильный ответ из UniEdit
     neighborhood_probs = []
-    pairs = zip(example["neighborhood_prompts"], example["neighborhood_targets"])
-    for prompt, old_answer in pairs:
-        neighborhood_probs += test_prediction(model=model,tok=tokenizer,prefixes=[prompt],target_new=example["target_new"],target_true=old_answer,device=device)
-
+    pairs = zip(example["neighborhood_prompts"], example["neighborhood_targets"],neighborhood_answers)
+    for prompt, old_answer, generated in pairs:
+        prediction = test_prediction(model=model,tok=tokenizer,prefixes=[prompt],target_new=old_answer,target_true=old_answer,device=device)[0]
+        neighborhood_probs.append({
+            "target": old_answer,
+            "target_nll": prediction["target_new"],
+            "correct": contains_answer(generated["answer"], [old_answer])
+        })
     if neighborhood_probs:
-        neighborhood_success = float(np.mean([item["target_true"] <= item["target_new"] for item in neighborhood_probs]))
-        neighborhood_diff = float(np.mean([np.exp(-item["target_true"]) - np.exp(-item["target_new"]) for item in neighborhood_probs]))
+        neighborhood_success = float(np.mean([item["correct"] for item in neighborhood_probs]))
     else:
         neighborhood_success = None
-        neighborhood_diff = None
+
 
     metrics["neighborhood_prompts_probs"] = neighborhood_probs
     metrics["neighborhood_success"] = neighborhood_success
-    metrics["neighborhood_diff"] = neighborhood_diff
+    metrics["neighborhood_diff"] = None
 
     return metrics
 
-for LAYER in [2,3,14,15,30,31]:
+for LAYER in [15,30,31]:
     RESULTS_PATH = f"./results/ftm_uniedit_{LAYER}_cpt.json"
     counterfact = load_counterfact(COUNTERFACT_PATH)
     examples = [prepare_counterfact_example(counterfact[i]) for i in range(N_EXAMPLES)]
@@ -364,7 +381,7 @@ for LAYER in [2,3,14,15,30,31]:
     #KNOWLEDGE GROUP
         category, known_hits, n_formulations = knowledge_category(answer_before, paraphrases_before, example["valid_answers"])
     
-        counterfact_metrics_pre = evaluate_counterfact_metrics(model=editor.model,tokenizer=tokenizer,example=example,device=device)
+        counterfact_metrics_pre = evaluate_counterfact_metrics(model=editor.model,tokenizer=tokenizer,example=example,device=device,neighborhood_answers=neighborhood_before)
     
     #FT-M EDIT
         locality_inputs = {
@@ -391,10 +408,7 @@ for LAYER in [2,3,14,15,30,31]:
             tokenizer,
             example["prompt"],
             device
-        )
-        counterfact_metrics_post = evaluate_counterfact_metrics(model=edited_model,tokenizer=tokenizer,example=example,device=device)
-        counterfact_metrics = {"pre": counterfact_metrics_pre,
-                               "post": counterfact_metrics_post,}
+        )    
     #PARAPHRASES AFTER
         paraphrases_after = evaluate_prompts(
             edited_model,
@@ -410,6 +424,15 @@ for LAYER in [2,3,14,15,30,31]:
             example["neighborhood_prompts"],
             device
         )
+
+        counterfact_metrics_post = evaluate_counterfact_metrics(model=edited_model,tokenizer=tokenizer,example=example,device=device,neighborhood_answers=neighborhood_after)
+        counterfact_metrics_post["neighborhood_diff"] = float(np.mean([np.exp(-post["target_nll"]) - np.exp(-pre["target_nll"]) for pre, post in zip(
+                counterfact_metrics_pre["neighborhood_prompts_probs"],
+                counterfact_metrics_post["neighborhood_prompts_probs"]
+            )])) if counterfact_metrics_pre["neighborhood_prompts_probs"] else None
+
+        counterfact_metrics = {"pre": counterfact_metrics_pre,
+                               "post": counterfact_metrics_post,}
     
     #RESTORE
         restore_weights(
@@ -456,12 +479,35 @@ for LAYER in [2,3,14,15,30,31]:
             restored=restored,
             restore_max_difference=restore_max_difference
         )
-    
+        result["edit_outcome"] = {"correct_before": contains_answer(answer_before, example["valid_answers"]),
+                                  "correct_after": contains_answer(answer_after, example["valid_answers"])}
         all_results.append(result)
+
+        
     
     knowledge_groups = defaultdict(list)
     for result in all_results:
         knowledge_groups[result["initial_knowledge"]["category"]].append(result)
+
+    edit_outcome_summary = {
+    "errors_corrected": 0,
+    "correct_answers_preserved": 0,
+    "correct_answers_lost": 0,
+    "errors_not_corrected": 0
+    }
+
+    for result in all_results:
+        before = result["edit_outcome"]["correct_before"]
+        after = result["edit_outcome"]["correct_after"]
+
+        if not before and after:
+            edit_outcome_summary["errors_corrected"] += 1
+        elif before and after:
+            edit_outcome_summary["correct_answers_preserved"] += 1
+        elif before and not after:
+            edit_outcome_summary["correct_answers_lost"] += 1
+        else:
+            edit_outcome_summary["errors_not_corrected"] += 1
     
     counterfact_metric_summary = {}
     for stage in ["pre", "post"]:
@@ -495,7 +541,7 @@ for LAYER in [2,3,14,15,30,31]:
                                  "old_answer_usable": sum(result["old_answer_usable"] for result in results)}
     
     with open(RESULTS_PATH,"w",encoding="utf-8") as f:
-        json.dump( {"results": all_results,"counterfact_metric_summary": counterfact_metric_summary, "knowledge_group_summary":knowledge_group_summary,"diff_group_summary": diff_group_summary,"group_sizes": group_sizes},f,ensure_ascii=False,indent=4, )
+        json.dump( {"results": all_results,"counterfact_metric_summary": counterfact_metric_summary, "knowledge_group_summary":knowledge_group_summary,"diff_group_summary": diff_group_summary,"group_sizes": group_sizes, "edit_outcome_summary": edit_outcome_summary},f,ensure_ascii=False,indent=4, )
     
     print("RESULTS SAVED")
     del editor
