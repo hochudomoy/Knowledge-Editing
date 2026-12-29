@@ -32,7 +32,7 @@
                     "rewrite_diff": -0.21015172265623427,
                     "paraphrase_diff": 0.25704900492540683,
                     "neighborhood_diff": null,
-                    "target_new_nll": 2.492183208465576,
+                    "target_new_nll": 2.4921863079071045,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Reginald Langdon Langdon-Down",
@@ -48,7 +48,7 @@
                     "rewrite_diff": 0.9772810090589642,
                     "paraphrase_diff": 0.3139488177993323,
                     "neighborhood_diff": -0.011878384855456812,
-                    "target_new_nll": 0.001733706914819777,
+                    "target_new_nll": 0.0017336830496788025,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Reginald Langdon Langdon-Down",
@@ -172,7 +172,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.28582501411438,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "6876736",
@@ -188,7 +188,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.000662637877508386,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009899202734231949,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "6876736",
@@ -480,7 +480,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.8451089859008789,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "2003-7-10 AD",
@@ -496,7 +496,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0007218499990047506,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006470706779509783,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "2003-7-10 AD",
@@ -580,7 +580,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.2385833263397217,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "HMS Arabis",
@@ -596,7 +596,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0007205754129039583,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.005277224350720644,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "HMS Arabis",
@@ -680,7 +680,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.4915754199028015,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Epiphan Systems",
@@ -696,7 +696,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.00018463411326759282,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.00958035048097372,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Epiphan Systems",
@@ -780,7 +780,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.853580117225647,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Melissa Rodríguez",
@@ -796,7 +796,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 1.7253719713867383e-07,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006238375324755907,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Melissa Rodríguez",
@@ -912,7 +912,7 @@
                     "rewrite_diff": -0.001380143574723991,
                     "paraphrase_diff": -1.8972275617480323e-06,
                     "neighborhood_diff": null,
-                    "target_new_nll": 1.9970859289169312,
+                    "target_new_nll": 1.9970834255218506,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -928,7 +928,7 @@
                     "rewrite_diff": 0.990750702703506,
                     "paraphrase_diff": 0.003538162601119557,
                     "neighborhood_diff": 0.024596534650497288,
-                    "target_new_nll": 0.009289376437664032,
+                    "target_new_nll": 0.009289494715631008,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -1252,7 +1252,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.951984703540802,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Shingrix",
@@ -1268,7 +1268,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.003344878046461976,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006476833950728178,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Shingrix",
@@ -1360,7 +1360,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.6610941290855408,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Caio Narcio",
@@ -1376,7 +1376,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.00024260781933909683,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008663265965878963,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Caio Narcio",
@@ -1468,7 +1468,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.3123108744621277,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -1484,7 +1484,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0010591747086630297,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.003928536083549261,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -1684,7 +1684,7 @@
                     "rewrite_diff": -0.21729097770342484,
                     "paraphrase_diff": 0.0034076711890410286,
                     "neighborhood_diff": null,
-                    "target_new_nll": 3.190969944000244,
+                    "target_new_nll": 3.190969467163086,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "hsa-miR-1-3p",
@@ -1700,7 +1700,7 @@
                     "rewrite_diff": 0.970881280882418,
                     "paraphrase_diff": 0.11011864790296282,
                     "neighborhood_diff": 0.009632308593235106,
-                    "target_new_nll": 0.006522768177092075,
+                    "target_new_nll": 0.0065228380262851715,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "hsa-miR-1-3p",
@@ -2240,7 +2240,7 @@
                     "rewrite_diff": -0.6359241051244373,
                     "paraphrase_diff": -0.4375227314959506,
                     "neighborhood_diff": null,
-                    "target_new_nll": 1.6142991781234741,
+                    "target_new_nll": 1.6143020391464233,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "1978 AD",
@@ -2256,7 +2256,7 @@
                     "rewrite_diff": 0.8640524643950994,
                     "paraphrase_diff": 0.12679621325602203,
                     "neighborhood_diff": 0.001766667080114026,
-                    "target_new_nll": 0.00531966146081686,
+                    "target_new_nll": 0.005319632589817047,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "1978 AD",
@@ -2348,7 +2348,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.1171040534973145,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Mine-Resistant Ambush Protected vehicle",
@@ -2364,7 +2364,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.10013868654200984,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.003905526828020811,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Mine-Resistant Ambush Protected vehicle",
@@ -2464,7 +2464,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.3308990001678467,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Biologia orokorra",
@@ -2480,7 +2480,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0019500242776641068,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.00989547185599804,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Biologia orokorra",
@@ -2712,7 +2712,7 @@
                     "rewrite_diff": -0.4696379766610594,
                     "paraphrase_diff": -0.20415690159641883,
                     "neighborhood_diff": null,
-                    "target_new_nll": 5.933078289031982,
+                    "target_new_nll": 5.933074474334717,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "head pressing",
@@ -3020,7 +3020,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.540710210800171,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "(+)-pseudoephedrine",
@@ -3036,7 +3036,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.01577008181521817,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006905282381922007,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "(+)-pseudoephedrine",
@@ -3292,7 +3292,7 @@
                     "rewrite_diff": -0.45131988454221766,
                     "paraphrase_diff": -0.3432128677991462,
                     "neighborhood_diff": null,
-                    "target_new_nll": 3.6479861736297607,
+                    "target_new_nll": 3.647979259490967,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "infection",
@@ -3308,7 +3308,7 @@
                     "rewrite_diff": 0.8548384225807436,
                     "paraphrase_diff": 0.48764945906776724,
                     "neighborhood_diff": 0.0011976988936266081,
-                    "target_new_nll": 0.008770870044827461,
+                    "target_new_nll": 0.00877075269818306,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "infection",
@@ -3880,7 +3880,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.157188892364502,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "1.67631 hectare",
@@ -3896,7 +3896,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0010356856873903891,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.004049286246299744,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "1.67631 hectare",
@@ -3980,7 +3980,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.5409234166145325,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -3996,7 +3996,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.003024140735825187,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008273620158433914,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -4180,7 +4180,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.1427979469299316,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Vaccine Adverse Event Reporting System",
@@ -4196,7 +4196,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.011272961053064176,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009766973555088043,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Vaccine Adverse Event Reporting System",
@@ -4288,7 +4288,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.11946377903223038,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "355th Squadron",
@@ -4304,7 +4304,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.003459058199331233,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.00241342606022954,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "355th Squadron",
@@ -4404,7 +4404,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.798241138458252,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "parliament of Yugoslavia",
@@ -4420,7 +4420,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.001898582779211496,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006506773643195629,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "parliament of Yugoslavia",
@@ -4744,7 +4744,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.13273930549621582,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "medical specialty",
@@ -4760,7 +4760,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -1.7855928368015707e-05,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0004404490755405277,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "medical specialty",
@@ -5084,7 +5084,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.927436113357544,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Mesoleptidea kodiakensis",
@@ -5100,7 +5100,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0002797853081917723,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008700132369995117,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Mesoleptidea kodiakensis",
@@ -5400,7 +5400,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.420670986175537,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -5416,7 +5416,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.017246342033389383,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009153071790933609,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -5624,7 +5624,7 @@
                     "rewrite_diff": -0.46762888669942904,
                     "paraphrase_diff": -0.07714772716442138,
                     "neighborhood_diff": null,
-                    "target_new_nll": 4.613720417022705,
+                    "target_new_nll": 4.613712310791016,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Love Medicine",
@@ -5640,7 +5640,7 @@
                     "rewrite_diff": 0.9859359858782961,
                     "paraphrase_diff": 0.5084609816966096,
                     "neighborhood_diff": 0.03654561966689372,
-                    "target_new_nll": 0.006881683599203825,
+                    "target_new_nll": 0.006881624925881624,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Love Medicine",
@@ -6064,7 +6064,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.2787413001060486,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Chemistry and modeling for cancer biology",
@@ -6080,7 +6080,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0006801737049160866,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008494027890264988,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Chemistry and modeling for cancer biology",
@@ -6776,7 +6776,7 @@
                     "rewrite_diff": -0.5167479914815631,
                     "paraphrase_diff": -0.10832277808277178,
                     "neighborhood_diff": null,
-                    "target_new_nll": 1.936449646949768,
+                    "target_new_nll": 1.9364451169967651,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "type 5 olfactory bulb granule cell",
@@ -6792,7 +6792,7 @@
                     "rewrite_diff": 0.8682823212252001,
                     "paraphrase_diff": -0.0538327265294754,
                     "neighborhood_diff": -0.00045195738192520263,
-                    "target_new_nll": 0.009845105931162834,
+                    "target_new_nll": 0.009845067746937275,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "type 5 olfactory bulb granule cell",
@@ -7284,7 +7284,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.904697299003601,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -7300,7 +7300,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.003860758301986539,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.007674360182136297,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -7592,7 +7592,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.37090787291526794,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 42.69, longitude 23.71",
@@ -7608,7 +7608,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.00487584248636061,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0040196082554757595,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 42.69, longitude 23.71",
@@ -8172,7 +8172,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.7720658779144287,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Burn scar contracture",
@@ -8188,7 +8188,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0006892368811861772,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006510442588478327,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Burn scar contracture",
@@ -8504,7 +8504,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.4964884519577026,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Desmatodon bulbosus",
@@ -8520,7 +8520,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0007899831908186137,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006120237521827221,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Desmatodon bulbosus",
@@ -8604,7 +8604,7 @@
                     "rewrite_diff": -0.5697094445851472,
                     "paraphrase_diff": -0.027563836274896655,
                     "neighborhood_diff": null,
-                    "target_new_nll": 4.3217573165893555,
+                    "target_new_nll": 4.321760177612305,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Igor Denysenko",
@@ -8620,7 +8620,7 @@
                     "rewrite_diff": 0.9443842862499435,
                     "paraphrase_diff": 0.6591253257369637,
                     "neighborhood_diff": 0.0004555653050541191,
-                    "target_new_nll": 0.00797607284039259,
+                    "target_new_nll": 0.007976073771715164,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Igor Denysenko",
@@ -9152,7 +9152,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.0843088626861572,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "C₂₀H₂₀N₂O₃",
@@ -9168,7 +9168,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0893257660206388,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008657210506498814,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "C₂₀H₂₀N₂O₃",
@@ -9416,7 +9416,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.344587564468384,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "1112 degree Fahrenheit",
@@ -9432,7 +9432,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.04375776968976647,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.007361165713518858,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "1112 degree Fahrenheit",
@@ -9936,7 +9936,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.10905057936906815,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Oxford University Press",
@@ -9952,7 +9952,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.00027555039160491804,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008922724984586239,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Oxford University Press",
@@ -10276,7 +10276,7 @@
                     "rewrite_diff": -0.5050316732595552,
                     "paraphrase_diff": -0.05942048736877421,
                     "neighborhood_diff": null,
-                    "target_new_nll": 9.926651000976562,
+                    "target_new_nll": 9.926650047302246,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "glam metal",
@@ -10376,7 +10376,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.2659493684768677,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Estonian Navy",
@@ -10392,7 +10392,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.00035751812829660904,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.007806422188878059,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Estonian Navy",
@@ -10584,7 +10584,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.008035898208618,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -10600,7 +10600,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.009441806711603044,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008809189312160015,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -11132,7 +11132,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.2491025924682617,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Cowden syndrome 4",
@@ -11148,7 +11148,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.01567686103492717,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008709625340998173,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Cowden syndrome 4",
@@ -11396,7 +11396,7 @@
                     "rewrite_diff": -0.30528558140360224,
                     "paraphrase_diff": -0.07297495862929114,
                     "neighborhood_diff": null,
-                    "target_new_nll": 4.119434833526611,
+                    "target_new_nll": 4.119428634643555,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Commercial Generic Bioprocessing Apparatus",
@@ -11412,7 +11412,7 @@
                     "rewrite_diff": 0.9678861232588233,
                     "paraphrase_diff": 0.8770131428670596,
                     "neighborhood_diff": -0.006928701683708002,
-                    "target_new_nll": 0.009526995010674,
+                    "target_new_nll": 0.0095270536839962,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Commercial Generic Bioprocessing Apparatus",
@@ -11496,7 +11496,7 @@
                     "rewrite_diff": -0.40443499390151977,
                     "paraphrase_diff": -0.05708998179292227,
                     "neighborhood_diff": null,
-                    "target_new_nll": 6.222862243652344,
+                    "target_new_nll": 6.222864627838135,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "intracellular anatomical structure",
@@ -11596,7 +11596,7 @@
                     "rewrite_diff": -0.44538333985329714,
                     "paraphrase_diff": -0.009702643866971311,
                     "neighborhood_diff": null,
-                    "target_new_nll": 6.683394908905029,
+                    "target_new_nll": 6.683403968811035,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "manufacture of railway locomotives and rolling stock",
@@ -11612,7 +11612,7 @@
                     "rewrite_diff": 0.9742354332675455,
                     "paraphrase_diff": 0.02050132554831198,
                     "neighborhood_diff": 0.025285601805660196,
-                    "target_new_nll": 0.008799702860414982,
+                    "target_new_nll": 0.008799939416348934,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "manufacture of railway locomotives and rolling stock",
@@ -11796,7 +11796,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.47263413667678833,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Capparis polyantha",
@@ -11812,7 +11812,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0023138145326802306,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008737175725400448,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Capparis polyantha",
@@ -12360,7 +12360,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.9460943937301636,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "ascending cholangitis",
@@ -12376,7 +12376,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.03730198617182018,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0031673761550337076,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "ascending cholangitis",
@@ -12616,7 +12616,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.0642400979995728,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "polymerase chain reaction",
@@ -12632,7 +12632,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.016214957835436486,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008248652331531048,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "polymerase chain reaction",
@@ -12864,7 +12864,7 @@
                     "rewrite_diff": -0.34938817610151685,
                     "paraphrase_diff": -0.16209790521680797,
                     "neighborhood_diff": null,
-                    "target_new_nll": 2.8583364486694336,
+                    "target_new_nll": 2.858333110809326,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "coronary artery",
@@ -12880,7 +12880,7 @@
                     "rewrite_diff": 0.9875161612067135,
                     "paraphrase_diff": 0.005175618398429277,
                     "neighborhood_diff": -0.00023856911249825474,
-                    "target_new_nll": 0.009407217614352703,
+                    "target_new_nll": 0.009407158941030502,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "coronary artery",
@@ -13180,7 +13180,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.8921154737472534,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "4114.0 square kilometre",
@@ -13196,7 +13196,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.09228962110084625,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0073729874566197395,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "4114.0 square kilometre",
@@ -13380,7 +13380,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.9914000034332275,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "77th Aeronautical Systems Wing",
@@ -13396,7 +13396,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.00805997448715343,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.00875362940132618,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "77th Aeronautical Systems Wing",
@@ -13496,7 +13496,7 @@
                     "rewrite_diff": -0.18580184908069705,
                     "paraphrase_diff": -0.16870192580424054,
                     "neighborhood_diff": null,
-                    "target_new_nll": 6.392370223999023,
+                    "target_new_nll": 6.392360210418701,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "August Christian Bach",
@@ -13512,7 +13512,7 @@
                     "rewrite_diff": 0.9933907654770021,
                     "paraphrase_diff": 0.47806450442834314,
                     "neighborhood_diff": 0.0004115700170837933,
-                    "target_new_nll": 0.006500053685158491,
+                    "target_new_nll": 0.006499817129224539,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "August Christian Bach",
@@ -13596,7 +13596,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.7396774291992188,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Silver Alert",
@@ -13612,7 +13612,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.00013366518190211608,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008311979472637177,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Silver Alert",
@@ -13696,7 +13696,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.4199741780757904,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Exiguobacterium",
@@ -13712,7 +13712,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.013593135688618793,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009211704134941101,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Exiguobacterium",
@@ -13796,7 +13796,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.19464589655399323,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "perforating granuloma annulare",
@@ -13812,7 +13812,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0030335311647607423,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.004965830594301224,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "perforating granuloma annulare",
@@ -13896,7 +13896,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.2292439937591553,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -13912,7 +13912,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.12171696499543981,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.007420029956847429,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -14268,7 +14268,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.0739543437957764,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "energy derivation by oxidation of reduced inorganic compounds",
@@ -14284,7 +14284,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.25723440000915737,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006578510161489248,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "energy derivation by oxidation of reduced inorganic compounds",
@@ -14632,7 +14632,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.8174806833267212,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -14648,7 +14648,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.05333887442410147,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006566543132066727,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -15396,7 +15396,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.4398745596408844,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Burkitt lymphoma",
@@ -15412,7 +15412,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.002942453274771731,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009300664067268372,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Burkitt lymphoma",
@@ -16060,7 +16060,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.1093095541000366,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "male",
@@ -16076,7 +16076,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.025563157893393227,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006952735595405102,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "male",
@@ -16160,7 +16160,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.6932057738304138,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "U Street Station",
@@ -16176,7 +16176,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0003241630570228163,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.005423298571258783,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "U Street Station",
@@ -16276,7 +16276,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.329313188791275,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Brazilian Portuguese",
@@ -16292,7 +16292,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.04358481419191673,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.00837003905326128,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Brazilian Portuguese",
@@ -16584,7 +16584,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.10320758819580078,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 58.53, longitude 16.43",
@@ -16600,7 +16600,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.011638943299762047,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009624205529689789,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 58.53, longitude 16.43",
@@ -16684,7 +16684,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.7290999293327332,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "psychiatrist",
@@ -16700,7 +16700,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -2.1241194278395646e-06,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.005579595919698477,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "psychiatrist",
@@ -17264,7 +17264,7 @@
                     "rewrite_diff": -0.25309773539181973,
                     "paraphrase_diff": -0.04808559214299865,
                     "neighborhood_diff": null,
-                    "target_new_nll": 13.654851913452148,
+                    "target_new_nll": 13.654855728149414,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "prevention",
@@ -17280,7 +17280,7 @@
                     "rewrite_diff": 0.99072378866998,
                     "paraphrase_diff": 0.1504766318113454,
                     "neighborhood_diff": 0.0029749481143750076,
-                    "target_new_nll": 0.008643122389912605,
+                    "target_new_nll": 0.008643240667879581,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "prevention",
@@ -17464,7 +17464,7 @@
                     "rewrite_diff": -0.4681888082698741,
                     "paraphrase_diff": 0.24898965014707758,
                     "neighborhood_diff": null,
-                    "target_new_nll": 4.585626602172852,
+                    "target_new_nll": 4.585626125335693,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Russian",
@@ -18624,7 +18624,7 @@
                     "rewrite_diff": -0.26457483037816265,
                     "paraphrase_diff": -0.1071651103752068,
                     "neighborhood_diff": null,
-                    "target_new_nll": 5.731019496917725,
+                    "target_new_nll": 5.73101806640625,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Wayne County",
@@ -18640,7 +18640,7 @@
                     "rewrite_diff": 0.9689396136297617,
                     "paraphrase_diff": -0.14109163964968252,
                     "neighborhood_diff": 0.054910269463693775,
-                    "target_new_nll": 0.00587882287800312,
+                    "target_new_nll": 0.005878704600036144,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Wayne County",
@@ -18824,7 +18824,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.432859182357788,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -18840,7 +18840,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.01077815622570509,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0057649458758533,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -18924,7 +18924,7 @@
                     "rewrite_diff": -0.21430880331110735,
                     "paraphrase_diff": -0.13087674008459926,
                     "neighborhood_diff": null,
-                    "target_new_nll": 5.7486042976379395,
+                    "target_new_nll": 5.748577117919922,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Saint-Pée-sur-Nivelle",
@@ -19340,7 +19340,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.21397921442985535,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"Landscape Album in Various Styles: Landscape after Ni Zan\"",
@@ -19356,7 +19356,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -8.480038312636516e-05,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006908077280968428,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"Landscape Album in Various Styles: Landscape after Ni Zan\"",
@@ -19720,7 +19720,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.7647214531898499,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "metabolic disease",
@@ -19736,7 +19736,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0015683091290357087,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008236569352447987,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "metabolic disease",
@@ -19876,7 +19876,7 @@
                     "rewrite_diff": 0.9460669092586321,
                     "paraphrase_diff": 0.3614818564933161,
                     "neighborhood_diff": -0.008740825037242075,
-                    "target_new_nll": 0.011011432856321335,
+                    "target_new_nll": 0.011011315509676933,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "intracellular organelle lumen",
@@ -20308,7 +20308,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.384757399559021,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Ivy Cottage",
@@ -20324,7 +20324,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.00026208269091468507,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009553934447467327,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Ivy Cottage",
@@ -20640,7 +20640,7 @@
                     "rewrite_diff": -0.50036841518489,
                     "paraphrase_diff": -0.2722536253943498,
                     "neighborhood_diff": null,
-                    "target_new_nll": 3.1331946849823,
+                    "target_new_nll": 3.1331989765167236,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "legal treatise",
@@ -21144,7 +21144,7 @@
                     "rewrite_diff": -0.37547208226495093,
                     "paraphrase_diff": -0.08877424605357637,
                     "neighborhood_diff": null,
-                    "target_new_nll": 2.984281539916992,
+                    "target_new_nll": 2.984279155731201,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"The development and validation of a computerised expert system for import risk analysis\"",
@@ -21260,7 +21260,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.26278138160705566,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -21276,7 +21276,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0006044126088406571,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.001453653909265995,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -21468,7 +21468,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.8912003636360168,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "New York City",
@@ -21484,7 +21484,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.06112961619766119,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006166910286992788,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "New York City",
@@ -21568,7 +21568,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.1104965209960938,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "USCIS Genealogy Program",
@@ -21584,7 +21584,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.00019214138448733504,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.002963428385555744,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "USCIS Genealogy Program",
@@ -22148,7 +22148,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.702949047088623,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "surgical operation",
@@ -22164,7 +22164,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.00016631519981687333,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009347567334771156,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "surgical operation",
@@ -22820,7 +22820,7 @@
                     "rewrite_diff": -0.3649156674126063,
                     "paraphrase_diff": -0.38243082619056556,
                     "neighborhood_diff": null,
-                    "target_new_nll": 4.045285224914551,
+                    "target_new_nll": 4.045287132263184,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Flavio Sala",
@@ -22836,7 +22836,7 @@
                     "rewrite_diff": 0.9805310552053429,
                     "paraphrase_diff": 0.5986988485847088,
                     "neighborhood_diff": 0.0005239846391217298,
-                    "target_new_nll": 0.009738908149302006,
+                    "target_new_nll": 0.009738849475979805,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Flavio Sala",
@@ -22936,7 +22936,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.127108097076416,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Inflammatory fibroid polyp",
@@ -22952,7 +22952,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.05796113791200762,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.007469441741704941,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Inflammatory fibroid polyp",
@@ -23660,7 +23660,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.3127843141555786,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "immunology",
@@ -23676,7 +23676,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.00044451083994364107,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009786990471184254,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "immunology",
@@ -24308,7 +24308,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.5062470436096191,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Atoms for Peace",
@@ -24324,7 +24324,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0034795545247762703,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006769833154976368,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Atoms for Peace",
@@ -24716,7 +24716,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.736280918121338,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "cycle sport",
@@ -24732,7 +24732,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.000724984004291018,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008652960881590843,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "cycle sport",
@@ -25124,7 +25124,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.6471810936927795,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Gonit",
@@ -25140,7 +25140,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 2.018396703555281e-05,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008443721570074558,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Gonit",
@@ -25264,7 +25264,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.7921738028526306,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -25280,7 +25280,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0021776604479130665,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008456257171928883,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -25528,7 +25528,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 4.419537544250488,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "voiceless uvular–epiglottal plosive",
@@ -25544,7 +25544,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.030758188986366564,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009730054996907711,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "voiceless uvular–epiglottal plosive",
@@ -25976,7 +25976,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.3758945167064667,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Ahmed Yusuf Yasin",
@@ -25992,7 +25992,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0028373579084048067,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009552289731800556,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Ahmed Yusuf Yasin",
@@ -26284,7 +26284,7 @@
                     "rewrite_diff": -0.2559217296829507,
                     "paraphrase_diff": -0.2348807484436396,
                     "neighborhood_diff": null,
-                    "target_new_nll": 5.442216873168945,
+                    "target_new_nll": 5.442217826843262,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "female",
@@ -26384,7 +26384,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.11981378495693207,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -26400,7 +26400,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.00210781797568888,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.004848271608352661,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -26584,7 +26584,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.07498393952846527,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -26600,7 +26600,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.007734135093014016,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.005012086592614651,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -26684,7 +26684,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.1039373874664307,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "BPH-1-CAFTD-01",
@@ -26700,7 +26700,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.004918096746828634,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008734866045415401,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "BPH-1-CAFTD-01",
@@ -27652,7 +27652,7 @@
                     "rewrite_diff": -0.4201246246786702,
                     "paraphrase_diff": 0.00040388579026828385,
                     "neighborhood_diff": null,
-                    "target_new_nll": 3.7327041625976562,
+                    "target_new_nll": 3.73270583152771,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -27668,7 +27668,7 @@
                     "rewrite_diff": 0.9910002703097536,
                     "paraphrase_diff": 0.29924514232728033,
                     "neighborhood_diff": -0.0501053546362541,
-                    "target_new_nll": 0.008706917986273766,
+                    "target_new_nll": 0.008706741034984589,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -28440,7 +28440,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.478102207183838,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -28456,7 +28456,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0035244288363567716,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008478167466819286,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -29868,7 +29868,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 6.141594409942627,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "cycloplegia",
@@ -29884,7 +29884,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.10685690344748527,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0094377426430583,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "cycloplegia",
@@ -29968,7 +29968,7 @@
                     "rewrite_diff": -0.5607053561897757,
                     "paraphrase_diff": -0.5224734371310986,
                     "neighborhood_diff": null,
-                    "target_new_nll": 3.555634021759033,
+                    "target_new_nll": 3.5556344985961914,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "SABIO-Reaction Kinetics Database",
@@ -29984,7 +29984,7 @@
                     "rewrite_diff": 0.9852224047693818,
                     "paraphrase_diff": 0.23596738979814857,
                     "neighborhood_diff": -0.0023003068132643038,
-                    "target_new_nll": 0.009689164347946644,
+                    "target_new_nll": 0.009689340367913246,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "SABIO-Reaction Kinetics Database",
@@ -30356,7 +30356,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.0726274251937866,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"Taking off the mask: practical exercises to help understand and minimise the effects of autistic camouflaging\"",
@@ -30372,7 +30372,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.043449272330931404,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.00915306992828846,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"Taking off the mask: practical exercises to help understand and minimise the effects of autistic camouflaging\"",
@@ -30596,7 +30596,7 @@
                     "rewrite_diff": -0.18460996336075133,
                     "paraphrase_diff": -0.14892450417719078,
                     "neighborhood_diff": null,
-                    "target_new_nll": 3.877138137817383,
+                    "target_new_nll": 3.8771371841430664,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Once Upon a Time in the West",
@@ -30612,7 +30612,7 @@
                     "rewrite_diff": 0.9095642876870598,
                     "paraphrase_diff": -0.12412453987972755,
                     "neighborhood_diff": 0.0016830634638696357,
-                    "target_new_nll": 0.009153024293482304,
+                    "target_new_nll": 0.009153317660093307,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Once Upon a Time in the West",
@@ -30696,7 +30696,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.578217625617981,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"A Study to Evaluate Adverse Events and Change in Disease Activity in Participants Between 18 to 75 Years of Age Treated With Intravenous",
@@ -30712,7 +30712,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.00011146954262036823,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.001903149182908237,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"A Study to Evaluate Adverse Events and Change in Disease Activity in Participants Between 18 to 75 Years of Age Treated With Intravenous",
@@ -30796,7 +30796,7 @@
                     "rewrite_diff": -0.3363587065609486,
                     "paraphrase_diff": -0.009869868873256932,
                     "neighborhood_diff": null,
-                    "target_new_nll": 3.4098129272460938,
+                    "target_new_nll": 3.4098103046417236,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -30812,7 +30812,7 @@
                     "rewrite_diff": 0.9677319663653471,
                     "paraphrase_diff": 0.6908017310982941,
                     "neighborhood_diff": -0.008946185219062583,
-                    "target_new_nll": 0.009254738688468933,
+                    "target_new_nll": 0.00925480853766203,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -30896,7 +30896,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.6731078624725342,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -30912,7 +30912,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.015656197690892704,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.004443744197487831,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -31368,7 +31368,7 @@
                     "rewrite_diff": -0.5554570780225268,
                     "paraphrase_diff": -0.20578673153708893,
                     "neighborhood_diff": null,
-                    "target_new_nll": 4.527912616729736,
+                    "target_new_nll": 4.527915000915527,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 54.01, longitude 20.07",
@@ -31384,7 +31384,7 @@
                     "rewrite_diff": 0.9746744402477263,
                     "paraphrase_diff": -0.02733685245207132,
                     "neighborhood_diff": 0.004082704424368533,
-                    "target_new_nll": 0.009970469400286674,
+                    "target_new_nll": 0.009970292448997498,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 54.01, longitude 20.07",
@@ -31940,7 +31940,7 @@
                     "rewrite_diff": -0.5378529145486952,
                     "paraphrase_diff": -0.36540353525519265,
                     "neighborhood_diff": null,
-                    "target_new_nll": 1.5541279315948486,
+                    "target_new_nll": 1.5541274547576904,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Moscow",
@@ -31956,7 +31956,7 @@
                     "rewrite_diff": 0.8485360972432997,
                     "paraphrase_diff": 0.3069358514396401,
                     "neighborhood_diff": -7.125125662582146e-05,
-                    "target_new_nll": 0.007677034940570593,
+                    "target_new_nll": 0.007677058223634958,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Moscow",
@@ -32256,7 +32256,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.3160729706287384,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -32272,7 +32272,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0013560285429931214,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0031847732607275248,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -32356,7 +32356,7 @@
                     "rewrite_diff": -0.10113427337981906,
                     "paraphrase_diff": 0.15346216429937962,
                     "neighborhood_diff": null,
-                    "target_new_nll": 1.2647589445114136,
+                    "target_new_nll": 1.2647607326507568,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "dermatophytosis",
@@ -32372,7 +32372,7 @@
                     "rewrite_diff": 0.906233077360347,
                     "paraphrase_diff": 0.2603127260710692,
                     "neighborhood_diff": -0.06817486838860176,
-                    "target_new_nll": 0.006899033673107624,
+                    "target_new_nll": 0.006898871157318354,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "dermatophytosis",
@@ -33228,7 +33228,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.0694162845611572,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 54.01, longitude 11.71",
@@ -33244,7 +33244,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.01145084519529678,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.007921691052615643,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 54.01, longitude 11.71",
@@ -33444,7 +33444,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.18881447613239288,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Barry M. Belgorod",
@@ -33460,7 +33460,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 3.1555827493583155e-05,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.007913521490991116,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Barry M. Belgorod",
@@ -33544,7 +33544,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.146362543106079,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "arthropathy",
@@ -33560,7 +33560,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0032194863376844344,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009443438611924648,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "arthropathy",
@@ -33652,7 +33652,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.746269941329956,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "epidermolysis bullosa simplex with mottled pigmentation",
@@ -33668,7 +33668,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.03857346921163202,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009269529022276402,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "epidermolysis bullosa simplex with mottled pigmentation",
@@ -34432,7 +34432,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.8868530988693237,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -34448,7 +34448,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.028235721390796775,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009148424491286278,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -34856,7 +34856,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.249841570854187,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "trial of Beatrix Robbie",
@@ -34872,7 +34872,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 2.8120922900237537e-05,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0024290571454912424,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "trial of Beatrix Robbie",
@@ -35212,7 +35212,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 5.212268829345703,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "disease management",
@@ -35228,7 +35228,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0010963688021481625,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.005852211266756058,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "disease management",
@@ -35412,7 +35412,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.39624080061912537,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "1964 AD",
@@ -35428,7 +35428,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.021351811959726043,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.001220090314745903,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "1964 AD",
@@ -35844,7 +35844,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.69736909866333,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -35860,7 +35860,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.002370528624393714,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006500609684735537,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -36516,7 +36516,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.4353811740875244,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "C1=CC(=CC=C1C#N)C(=O)CCCCCC#N",
@@ -36532,7 +36532,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.03510256545009027,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0017882735701277852,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "C1=CC(=CC=C1C#N)C(=O)CCCCCC#N",
@@ -36648,7 +36648,7 @@
                     "rewrite_diff": -0.4347864084141393,
                     "paraphrase_diff": -0.10916444914575027,
                     "neighborhood_diff": null,
-                    "target_new_nll": 6.5163726806640625,
+                    "target_new_nll": 6.516371726989746,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Brent McCauley",
@@ -36748,7 +36748,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.14182895421981812,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Catholic priest",
@@ -36764,7 +36764,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -7.299786708954469e-05,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0054128095507621765,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Catholic priest",
@@ -36848,7 +36848,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.4327251613140106,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"The General Medical and Pharmaceutical Services",
@@ -36864,7 +36864,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0015910525900684862,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.005621619522571564,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"The General Medical and Pharmaceutical Services",
@@ -37344,7 +37344,7 @@
                     "rewrite_diff": -0.3674781988254825,
                     "paraphrase_diff": -0.07943621777968045,
                     "neighborhood_diff": null,
-                    "target_new_nll": 2.818580389022827,
+                    "target_new_nll": 2.818579912185669,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Voice over IP",
@@ -37360,7 +37360,7 @@
                     "rewrite_diff": 0.9700709277101204,
                     "paraphrase_diff": 0.010398114876985814,
                     "neighborhood_diff": 0.00048326287302926144,
-                    "target_new_nll": 0.008188042789697647,
+                    "target_new_nll": 0.008188041858375072,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Voice over IP",
@@ -38556,7 +38556,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.1039013862609863,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -38572,7 +38572,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0041935675332695,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008610918186604977,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -38780,7 +38780,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.4047080278396606,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -38796,7 +38796,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.014646666200809618,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009639095515012741,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -39244,7 +39244,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 5.861841678619385,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"Yes, we fuck!\"",
@@ -39260,7 +39260,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0010434061735710093,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008235206827521324,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "\"Yes, we fuck!\"",
@@ -39444,7 +39444,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.8496131896972656,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Stanley Francis Burns",
@@ -39460,7 +39460,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -8.396311452990904e-05,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008721002377569675,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Stanley Francis Burns",
@@ -39652,7 +39652,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.600239872932434,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "blastic phase chronic myelogenous leukemia",
@@ -39668,7 +39668,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.002686843395584844,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.008313486352562904,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "blastic phase chronic myelogenous leukemia",
@@ -40308,7 +40308,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.8027199506759644,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -40324,7 +40324,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.01864268294380419,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0038864617235958576,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -40508,7 +40508,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.07719220221042633,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "discoid lupus erythematosus",
@@ -40524,7 +40524,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.011504790026663797,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0026771128177642822,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "discoid lupus erythematosus",
@@ -41012,7 +41012,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.8997808694839478,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "masculine",
@@ -41028,7 +41028,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0012649342126160104,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.009544847533106804,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "masculine",
@@ -41444,7 +41444,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.35423794388771057,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "neurology",
@@ -41460,7 +41460,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.002803672726831051,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.00894723180681467,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "neurology",
@@ -41724,7 +41724,7 @@
                     "rewrite_diff": -0.30522825475183235,
                     "paraphrase_diff": -0.03456033253807887,
                     "neighborhood_diff": null,
-                    "target_new_nll": 4.427071571350098,
+                    "target_new_nll": 4.427082061767578,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 40.69, longitude 29.97",
@@ -41740,7 +41740,7 @@
                     "rewrite_diff": 0.9886769598127142,
                     "paraphrase_diff": 0.07345057604665083,
                     "neighborhood_diff": 0.002553770558084867,
-                    "target_new_nll": 0.009233765304088593,
+                    "target_new_nll": 0.009233647957444191,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 40.69, longitude 29.97",
@@ -41956,7 +41956,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 2.501016139984131,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -41972,7 +41972,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.0001987751377410833,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.007833359763026237,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Yes",
@@ -42196,7 +42196,7 @@
                     "rewrite_diff": -0.17709389050884186,
                     "paraphrase_diff": -0.016973180713350265,
                     "neighborhood_diff": null,
-                    "target_new_nll": 2.972470760345459,
+                    "target_new_nll": 2.972470283508301,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Hassan Al-Qeed",
@@ -42212,7 +42212,7 @@
                     "rewrite_diff": 0.9797991709989375,
                     "paraphrase_diff": -0.006576182188948319,
                     "neighborhood_diff": 5.909978087559526e-05,
-                    "target_new_nll": 0.009616784751415253,
+                    "target_new_nll": 0.009616667404770851,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Hassan Al-Qeed",
@@ -42768,7 +42768,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.4354855716228485,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "plant anatomy",
@@ -42784,7 +42784,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": -0.0009045676089275826,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.0022835189010947943,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "plant anatomy",
@@ -43548,7 +43548,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 3.169809341430664,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 35.60, longitude -87.63",
@@ -43564,7 +43564,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 0.009042405914763685,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.006384190171957016,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Earth: latitude 35.60, longitude -87.63",
@@ -44112,7 +44112,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.29200294613838196,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "clinical sciences",
@@ -44128,7 +44128,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 1.9866815426232182e-05,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.005657298490405083,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "clinical sciences",
@@ -44220,7 +44220,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": null,
-                    "target_new_nll": null,
+                    "target_new_nll": 1.3699891567230225,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Bertrand Nicquevert",
@@ -44236,7 +44236,7 @@
                     "rewrite_diff": null,
                     "paraphrase_diff": null,
                     "neighborhood_diff": 3.181172909822679e-06,
-                    "target_new_nll": null,
+                    "target_new_nll": 0.002993850503116846,
                     "neighborhood_prompts_probs": [
                         {
                             "target": "Bertrand Nicquevert",
